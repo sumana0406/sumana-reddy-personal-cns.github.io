@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Personal Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <div id="password-screen" class="centered">
+    <h2>Enter Access Code</h2>
+    <input type="password" id="password-input" placeholder="Password" />
+    <button id="enter-btn">Enter</button>
+    <p id="error-message"></p>
+  </div>
+
+  <div id="main-content" class="hidden">
+    <div class="profile">
+      <img src="assets/yourphoto.jpg" alt="Your Photo" class="profile-pic" />
+      <h1>YSumana Reddy</h1>
+      <p>Computer Scientist | Aspiring Computational Neuroscientist | Tech Explorer</p>
+    </div>
+
+    <div class="cards">
+      <div class="card" onclick="openCard('about')">
+        <h3>About Me</h3>
+        <p>Quick intro about who you are and your interests.</p>
+      </div>
+      <div class="card" onclick="openCard('projects')">
+        <h3>Projects</h3>
+        <p>View my projects in AI, Neuroscience & Computing.</p>
+      </div>
+      <div class="card" onclick="openCard('contact')">
+        <h3>Contact</h3>
+        <p>Let’s connect — find my socials here.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
